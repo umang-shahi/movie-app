@@ -1,0 +1,134 @@
+.common-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  background-color: transparent;
+  transition: background-color 0.4s ease, padding 0.4s ease;
+  flex-wrap: wrap;
+}
+
+.common-header.scrolled {
+  background-color: black;
+  padding-bottom: 15px;
+}
+
+.common-header .common-header-logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.common-header .common-header-logo-image {
+  width: 50px;
+  min-width: 40px;
+}
+
+.common-header .common-header-logo-image img {
+  width: 100%;
+  height: auto;
+}
+
+.common-header .common-header-title {
+  font-family: "IM FELL French Canon", serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 28px;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.common-header > * {
+  margin: 5px 0;
+}
+
+@media (max-width: 1024px) {
+  .common-header {
+    padding: 12px 15px;
+  }
+  .common-header .common-header-title {
+    font-size: 22px;
+  }
+  .common-header .common-header-logo-image {
+    width: 45px;
+  }
+}
+
+@media (max-width: 768px) {
+  .common-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .common-header .common-header-logo {
+    margin-left: 0;
+    gap: 8px;
+  }
+
+  .common-header .common-header-title {
+    font-size: 20px;
+  }
+
+  .common-navbar {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .common-navbar p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .common-header {
+    padding: 8px 10px;
+  }
+
+  .common-header .common-header-logo {
+    gap: 6px;
+    width: 100%;
+  }
+
+  .common-header .common-header-title {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .common-header .common-header-logo-image {
+    width: 40px;
+  }
+
+  .common-navbar {
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start!important;
+    gap: 6px;
+  }
+
+  .common-navbar p {
+    font-size: 14px;
+    margin: 0;
+  }
+
+  .search-box-container {
+    width: 100%;
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .common-header .common-header-title {
+    font-size: 16px;
+  }
+  .common-header .common-header-logo-image {
+    width: 35px;
+  }
+}

@@ -1,0 +1,65 @@
+.filter-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #1a1a1a;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid #333;
+}
+
+.filter-button:hover {
+  background: #262626;
+}
+
+.filter-popup {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  background: #111;
+  border-radius: 14px;
+  padding: 18px;
+  width: 260px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  z-index: 999;
+  animation: slideDown 0.25s ease-out;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.apply-filter-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  background: #ccff00;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.filter-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.filter-row label {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.filter-row select {
+  padding: 8px;
+  border-radius: 6px;
+  background: #222;
+  color: #fff;
+  border: 1px solid #333;
+}
